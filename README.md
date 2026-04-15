@@ -1,8 +1,5 @@
 Ready to run project is in ImgToAscii/ReadyProgram folder.
 
-Demonstration at:
-https://www.youtube.com/watch?v=XvFcjI5Uiy8
-
 Description:
 
 To use the program you need to place a jpg file with a name "image" in the ImageFolder folder just as already done. 
