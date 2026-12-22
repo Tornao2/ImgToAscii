@@ -1,15 +1,26 @@
-Ready to run project is in ImgToAscii/ReadyProgram folder.
+# Image to ASCII
 
-Description:
+A C application that converts JPG images into ASCII art using pixel brightness analysis. The project uses the Allegro library to display the generated output in a graphical interface.
 
-To use the program you need to place a jpg file with a name "image" in the ImageFolder folder just as already done. 
+## Features
 
-You use the program with your mouse.
+- **JPG Image Loading** - Load an image from a predefined file and process its pixel data.
+- **Image Resizing** - Automatically resize images while preserving their aspect ratio, with a maximum output resolution of 120 × 90 pixels.
+- **ASCII Conversion** - Convert pixel brightness values into corresponding ASCII characters to recreate the image using text.
+- **Display Modes** - Choose between dark and light backgrounds, as well as colored and monochrome output.
+- **Graphical Interface** - Interact with the application through a mouse-controlled menu.
+- **Text Export** - Save the generated ASCII art to a text file when the application is closed.
 
-When the initial image has big dimensions, it can take a while for program to process it(it does it at the beginning of the program, before menu is shown)
+## Technologies
 
-Max dimensions of a shown image in ascii are 120x90 px (program should resize it correctly automatically)
+- C
+- Allegro 5
+- libjpeg
+- Visual Studio
+- NuGet
 
-Personally I prefer the dark mode over the light mode since it tends to create better view.
+## Usage
 
-The program will make a txt file with ascii art of the image when exiting the program. It uses the colorless and light combination to decide which characters to put.
+Place a JPG image named `image.jpg` in the `ImageFolder` directory and run the application. The program processes the image at startup and displays a menu where you can select the desired display mode.
+
+The generated ASCII art is saved to `ImageFolder/ascii.txt` when the application is closed.
